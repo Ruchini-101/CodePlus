@@ -1,0 +1,6 @@
+{
+  "keywords": ["def", "class", "if", "else", "return", "import", "for", "while", "public"],
+  "dataTypes": ["int","float","double","char","boolean"] ,
+  "comments": ["#", "//"],
+  "strings": ["\"", "'"]
+}
